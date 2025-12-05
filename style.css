@@ -1,0 +1,100 @@
+/* ===========================
+   STYLES DE BASE
+   =========================== */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f3f4f7;
+    color: #333;
+}
+
+/* ===========================
+   NAVIGATION (MENU)
+   =========================== */
+
+nav {
+    background-color: #333a73;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d6d9ff;
+}
+
+
+/* ===========================
+   TITRES
+   =========================== */
+
+section h1,
+section h2 {
+    text-align: center;
+    color: #333a73;
+    margin-bottom: 10px;
+}
+
+
+/* ===========================
+   SECTIONS
+   =========================== */
+
+section {
+    max-width: 900px;
+    background: white;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+/* ===========================
+   LISTES
+   =========================== */
+
+ul {
+    line-height: 1.8;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+
+/* ===========================
+   LIENS
+   =========================== */
+
+a {
+    color: #3559e0;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #1b2b91;
+}
+
+
+/* ===========================
+   FOOTER
+   =========================== */
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333a73;
+    color: white;
+    margin-top: 30px;
+}
